@@ -1,0 +1,15 @@
+{
+  "issue": 114,
+  "result": "success",
+  "model": "SHSW-1",
+  "generation": "Gen1",
+  "stock-firmware": "unknown",
+  "signal": "-66 dBm",
+  "login": "no",
+  "backup": "yes",
+  "package": "embedded",
+  "tool": "0.10.1",
+  "platform": "linux-x86_64",
+  "duration": "46 s",
+  "report-code": "bb00375608989dea"
+}
