@@ -1,0 +1,15 @@
+{
+  "issue": 118,
+  "result": "success",
+  "model": "SHRGBW2",
+  "generation": "Gen1",
+  "stock-firmware": "20230913-113259/v1.14.0-gcb84623",
+  "signal": "-67 dBm",
+  "login": "no",
+  "backup": "yes",
+  "package": "embedded",
+  "tool": "0.10.1",
+  "platform": "windows-x86_64",
+  "duration": "208 s",
+  "report-code": "30283f2ae3f9c59e"
+}
