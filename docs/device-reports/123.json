@@ -1,0 +1,15 @@
+{
+  "issue": 123,
+  "result": "success",
+  "model": "SHSW-1",
+  "generation": "Gen1",
+  "stock-firmware": "20231107-162940/v1.14.1-rc1-g0617c15",
+  "signal": "-80 dBm",
+  "login": "no",
+  "backup": "yes",
+  "package": "embedded",
+  "tool": "0.10.1",
+  "platform": "macos-aarch64",
+  "duration": "91 s",
+  "report-code": "bb78f054775c9641"
+}
